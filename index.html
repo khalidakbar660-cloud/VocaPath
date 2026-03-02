@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VocaPath - Navigator Karir SMK. Mapping Your Potential, Engineering Your Future. Platform pemetaan karir untuk siswa SMK.">
+  <title>VocaPath — Navigator Karir SMK</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">🧭</div>
+    <span>VocaPath</span>
+  </a>
+  <div class="nav-links" id="nav-links">
+    <a href="#jurusan">Jurusan</a>
+    <a href="#discovery">Discovery</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#guide">Petunjuk</a>
+    <a href="#gamifikasi">Level</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#mulai" class="nav-cta">Mulai Sekarang</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span> Platform Karir SMK #1</div>
+    <h1>
+      <span class="gradient-text">Mapping</span> Your Potential,<br>
+      <span class="gradient-text-2">Engineering</span> Your Future
+    </h1>
+    <p class="hero-tagline">"Temukan jalur kariermu, raih masa depan gemilang"</p>
+    <p class="hero-desc">VocaPath adalah kompas karier yang menemani siswa SMK sejak mendaftar hingga lulus. Kenali potensimu, kuasai keahlian, dan jadilah yang terdepan.</p>
+    <div class="hero-buttons">
+      <button class="btn btn-primary" id="start-test-btn">🎯 Mulai Tes Bakat</button>
+      <a href="#fitur" class="btn btn-outline">Jelajahi Fitur →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-number">6</div><div class="stat-label">Jurusan Unggulan</div></div>
+      <div class="stat-item"><div class="stat-number">3</div><div class="stat-label">Tahap Asesmen</div></div>
+      <div class="stat-item"><div class="stat-number">24/7</div><div class="stat-label">AI Assistant</div></div>
+      <div class="stat-item"><div class="stat-number">100%</div><div class="stat-label">Gratis</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== JURUSAN ===== -->
+<section class="section" id="jurusan">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">🏫 Program Keahlian</div>
+    <h2>6 Jurusan <span style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Unggulan</span></h2>
+    <p>Temukan jurusan yang paling sesuai dengan bakat dan minatmu</p>
+  </div>
+  <div class="jurusan-grid">
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(225,112,85,0.15);color:#E17055;">🔥</div>
+      <h3>Teknik Pengelasan</h3>
+      <p>Kuasai seni menyambung logam dengan berbagai teknik las modern sesuai standar industri internasional.</p>
+      <span class="jurusan-tag" style="background:rgba(225,112,85,0.1);color:#E17055;">Realistic</span>
+      <span class="jurusan-tag" style="background:rgba(225,112,85,0.1);color:#E17055;">Hands-on</span>
+    </div>
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(0,206,201,0.15);color:#00CEC9;">🤖</div>
+      <h3>Teknik Mekatronika</h3>
+      <p>Gabungan mekanik, elektronik, dan pemrograman untuk menciptakan sistem otomasi dan robotika canggih.</p>
+      <span class="jurusan-tag" style="background:rgba(0,206,201,0.1);color:#00CEC9;">Automation</span>
+      <span class="jurusan-tag" style="background:rgba(0,206,201,0.1);color:#00CEC9;">Robotics</span>
+    </div>
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(108,92,231,0.15);color:#6C5CE7;">💻</div>
+      <h3>Teknik Komputer & Jaringan</h3>
+      <p>Bangun dan kelola infrastruktur jaringan, server, dan keamanan siber di era digital.</p>
+      <span class="jurusan-tag" style="background:rgba(108,92,231,0.1);color:#6C5CE7;">Networking</span>
+      <span class="jurusan-tag" style="background:rgba(108,92,231,0.1);color:#6C5CE7;">Cyber Security</span>
+    </div>
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(253,203,110,0.15);color:#FDCB6E;">🏗️</div>
+      <h3>DPIB</h3>
+      <p>Desain Pemodelan dan Informasi Bangunan — wujudkan imajinasi arsitektur menjadi blueprint profesional.</p>
+      <span class="jurusan-tag" style="background:rgba(253,203,110,0.1);color:#FDCB6E;">3D Design</span>
+      <span class="jurusan-tag" style="background:rgba(253,203,110,0.1);color:#FDCB6E;">BIM</span>
+    </div>
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(0,184,148,0.15);color:#00B894;">🚗</div>
+      <h3>Teknik Kendaraan Ringan</h3>
+      <p>Pelajari sistem mesin, kelistrikan, dan perawatan kendaraan ringan sesuai standar pabrikan.</p>
+      <span class="jurusan-tag" style="background:rgba(0,184,148,0.1);color:#00B894;">Automotive</span>
+      <span class="jurusan-tag" style="background:rgba(0,184,148,0.1);color:#00B894;">Engine</span>
+    </div>
+    <div class="jurusan-card animate-on-scroll">
+      <div class="jurusan-icon" style="background:rgba(253,121,168,0.15);color:#FD79A8;">📊</div>
+      <h3>Pemasaran</h3>
+      <p>Kuasai strategi pemasaran digital, branding, dan kewirausahaan untuk sukses di dunia bisnis modern.</p>
+      <span class="jurusan-tag" style="background:rgba(253,121,168,0.1);color:#FD79A8;">Digital Marketing</span>
+      <span class="jurusan-tag" style="background:rgba(253,121,168,0.1);color:#FD79A8;">Business</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DISCOVERY CENTER ===== -->
+<section class="section discovery-section" id="discovery">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">🔬 Discovery Center</div>
+    <h2>Asesmen <span style="background:var(--gradient-2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Multi-Dimensi</span></h2>
+    <p>Tiga tahap tes presisi untuk pemetaan potensi yang akurat</p>
+  </div>
+  <div class="test-stages">
+    <div class="test-stage animate-on-scroll">
+      <div class="stage-num" style="background:var(--gradient-1);">1</div>
+      <h3>Tes RIASEC</h3>
+      <p>Memetakan kepribadianmu — Realistic, Investigative, Artistic, Social, Enterprising, atau Conventional.</p>
+    </div>
+    <div class="test-stage animate-on-scroll">
+      <div class="stage-num" style="background:var(--gradient-2);">2</div>
+      <h3>Tes Bakat Spesifik</h3>
+      <p>Mengukur kemampuan logika, spasial, mekanik, dan verbal untuk kecocokan jurusan yang lebih tajam.</p>
+    </div>
+    <div class="test-stage animate-on-scroll">
+      <div class="stage-num" style="background:var(--gradient-3);">3</div>
+      <h3>Matching Engine</h3>
+      <p>Menampilkan persentase kecocokan dengan 6 jurusan dalam grafik radar interaktif.</p>
+    </div>
+  </div>
+  <div class="animate-on-scroll" style="text-align:center;margin-top:40px;">
+    <button class="btn btn-primary" id="start-test-btn-2" onclick="document.getElementById('start-test-btn').click()">🚀 Coba Tes Sekarang</button>
+  </div>
+</section>
+
+<!-- ===== FITUR UTAMA ===== -->
+<section class="section" id="fitur">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">⚡ Fitur Unggulan</div>
+    <h2>Semua yang Kamu <span style="background:var(--gradient-3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Butuhkan</span></h2>
+    <p>Fitur lengkap untuk mendukung perjalanan kariermu</p>
+  </div>
+  <div class="features-grid">
+    <!-- Ruang Belajar -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">01</span>
+      <div class="feature-icon" style="background:rgba(108,92,231,0.15);color:#A29BFE;">📚</div>
+      <h3>Ruang Belajar & Modul Ajar</h3>
+      <div class="feature-sub">Digital Library</div>
+      <p>Pusat literasi mandiri lengkap dengan materi terstandar industri.</p>
+      <ul>
+        <li>Modul PDF & Jobsheet praktikum</li>
+        <li>Video tutorial demonstrasi teknis</li>
+        <li>Progress tracking materi</li>
+        <li>Download untuk akses offline</li>
+      </ul>
+    </div>
+    <!-- Voca-Lab -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">02</span>
+      <div class="feature-icon" style="background:rgba(0,206,201,0.15);color:#55EFC4;">🔧</div>
+      <h3>Voca-Lab</h3>
+      <div class="feature-sub">Smart Factory & Simulation</div>
+      <p>Ruang praktik virtual untuk menguji logika sebelum terjun ke alat asli.</p>
+      <ul>
+        <li>Simulasi PLC — kontrol konveyor & robot</li>
+        <li>Virtual Workshop mesin TKR</li>
+        <li>Denah 3D untuk DPIB</li>
+        <li>Simulasi jaringan untuk TKJ</li>
+      </ul>
+    </div>
+    <!-- Competition Hub -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">03</span>
+      <div class="feature-icon" style="background:rgba(253,121,168,0.15);color:#FD79A8;">🏆</div>
+      <h3>Competition Hub</h3>
+      <div class="feature-sub">Pusat Prestasi</div>
+      <p>Identifikasi bakat terbaik dan arahkan ke panggung kompetisi.</p>
+      <ul>
+        <li>Talent Scouting otomatis</li>
+        <li>Kalender LKS, O2SN, & lomba</li>
+        <li>Notifikasi guru untuk siswa unggul</li>
+        <li>Tracking riwayat prestasi</li>
+      </ul>
+    </div>
+    <!-- Voca-Bot -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">04</span>
+      <div class="feature-icon" style="background:rgba(253,203,110,0.15);color:#FDCB6E;">🤖</div>
+      <h3>Voca-Bot AI</h3>
+      <div class="feature-sub">Asisten Virtual 24/7</div>
+      <p>Chatbot cerdas yang siap membantu kapan saja, di mana saja.</p>
+      <ul>
+        <li>Jawaban pertanyaan teknis</li>
+        <li>Navigasi fitur website</li>
+        <li>Rekomendasi modul belajar</li>
+        <li>Panduan penggunaan platform</li>
+      </ul>
+    </div>
+    <!-- Portfolio -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">05</span>
+      <div class="feature-icon" style="background:rgba(0,184,148,0.15);color:#00B894;">🎨</div>
+      <h3>Portofolio Digital</h3>
+      <div class="feature-sub">Showcase Karya Terbaik</div>
+      <p>Ruang untuk mengunggah dan memamerkan hasil karya terbaikmu.</p>
+      <ul>
+        <li>Upload foto hasil las & proyek</li>
+        <li>Showcase desain gedung DPIB</li>
+        <li>Dokumentasi proyek jaringan</li>
+        <li>Visibel oleh perusahaan mitra</li>
+      </ul>
+    </div>
+    <!-- Nudging -->
+    <div class="feature-card animate-on-scroll">
+      <span class="feature-num">06</span>
+      <div class="feature-icon" style="background:rgba(225,112,85,0.15);color:#E17055;">🎯</div>
+      <h3>Smart Nudging</h3>
+      <div class="feature-sub">Dorongan Karier Cerdas</div>
+      <p>Sistem rekomendasi yang mendorong pengembangan potensi secara halus.</p>
+      <ul>
+        <li>Pop-up rekomendasi pelatihan</li>
+        <li>Sertifikasi gratis (Mikrotik, dll)</li>
+        <li>Analisis pola belajar siswa</li>
+        <li>Saran pengembangan personal</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PETUNJUK AKSES ===== -->
+<section class="section guide-section" id="guide">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">📖 User Guide</div>
+    <h2>Cara Mulai <span style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Petualanganmu</span></h2>
+    <p>Ikuti 5 langkah mudah ini untuk memaksimalkan VocaPath</p>
+  </div>
+  <div class="guide-steps">
+    <div class="guide-step animate-on-scroll">
+      <div class="guide-step-num">1</div>
+      <div class="guide-step-content">
+        <h3>🔬 Identifikasi Diri — Discovery Center</h3>
+        <p>Klik menu Discovery Center, selesaikan tes bakat minatmu. Hasilnya akan menentukan "Jalur Juara" yang disarankan untukmu.</p>
+      </div>
+    </div>
+    <div class="guide-step animate-on-scroll">
+      <div class="guide-step-num">2</div>
+      <div class="guide-step-content">
+        <h3>📚 Pelajari Senjatamu — Ruang Belajar</h3>
+        <p>Buka menu Ruang Belajar. Cari jurusanmu dan klik Download Modul untuk belajar secara offline atau tonton video tutorialnya.</p>
+      </div>
+    </div>
+    <div class="guide-step animate-on-scroll">
+      <div class="guide-step-num">3</div>
+      <div class="guide-step-content">
+        <h3>🔧 Uji Nyali — Voca-Lab</h3>
+        <p>Gunakan fitur Simulasi. Cobalah menjalankan sistem Smart Factory atau merakit jaringan virtual. Jangan takut salah, ini ruang belajar yang aman!</p>
+      </div>
+    </div>
+    <div class="guide-step animate-on-scroll">
+      <div class="guide-step-num">4</div>
+      <div class="guide-step-content">
+        <h3>📊 Pantau Progres — My Dashboard</h3>
+        <p>Cek statistikmu secara berkala. Jika skor kompetensimu naik, kamu akan mendapat Badge Prestasi yang bisa dilihat oleh perusahaan mitra sekolah.</p>
+      </div>
+    </div>
+    <div class="guide-step animate-on-scroll">
+      <div class="guide-step-num">5</div>
+      <div class="guide-step-content">
+        <h3>🤖 Butuh Bantuan? — Voca-Bot</h3>
+        <p>Klik ikon robot di pojok kanan bawah jika kamu tersesat atau butuh jawaban cepat tentang materi pelajaran.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GAMIFIKASI ===== -->
+<section class="section" id="gamifikasi">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">🎮 Gamifikasi</div>
+    <h2>Level Up <span style="background:var(--gradient-2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Kariermu</span></h2>
+    <p>Raih level dan badge untuk membuktikan kompetensimu</p>
+  </div>
+  <div class="levels-row">
+    <div class="level-card animate-on-scroll" style="border-color:rgba(108,92,231,0.3);">
+      <div class="level-icon">🌱</div>
+      <h3 style="color:#A29BFE;">Newbie</h3>
+      <p>Baru memulai perjalanan. Selesaikan tes pertama dan modul dasar.</p>
+      <div class="level-xp">0 — 500 XP</div>
+    </div>
+    <div class="level-card animate-on-scroll" style="border-color:rgba(0,206,201,0.3);">
+      <div class="level-icon">⚡</div>
+      <h3 style="color:#55EFC4;">Specialist</h3>
+      <p>Menguasai kompetensi inti. Mulai mengerjakan proyek dan simulasi.</p>
+      <div class="level-xp">500 — 2000 XP</div>
+    </div>
+    <div class="level-card animate-on-scroll" style="border-color:rgba(253,203,110,0.3);">
+      <div class="level-icon">👑</div>
+      <h3 style="color:#FDCB6E;">Expert</h3>
+      <p>Siap bertanding! Portofolio kuat dan rekam jejak prestasi gemilang.</p>
+      <div class="level-xp">2000+ XP</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DASHBOARD PREVIEW ===== -->
+<section class="section" id="dashboard" style="background:linear-gradient(180deg,var(--dark) 0%,var(--dark-surface) 100%);">
+  <div class="section-header animate-on-scroll">
+    <div class="section-badge">📊 Dashboard</div>
+    <h2>Pantau <span style="background:var(--gradient-3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Perkembanganmu</span></h2>
+    <p>Dashboard untuk Siswa, Guru, dan Orang Tua</p>
+  </div>
+  <div class="dashboard-preview animate-on-scroll">
+    <div class="dash-card">
+      <h4>📈 Progres Belajar</h4>
+      <div class="dash-value" style="color:#55EFC4;">72%</div>
+      <div class="dash-bar"><div class="dash-bar-fill" data-width="72%" style="width:0;background:var(--gradient-2);"></div></div>
+    </div>
+    <div class="dash-card">
+      <h4>🎯 Kecocokan Jurusan</h4>
+      <div class="dash-value" style="color:#A29BFE;">TKJ</div>
+      <div class="dash-bar"><div class="dash-bar-fill" data-width="89%" style="width:0;background:var(--gradient-1);"></div></div>
+    </div>
+    <div class="dash-card">
+      <h4>🏆 Badge Diraih</h4>
+      <div class="dash-value" style="color:#FDCB6E;">5</div>
+      <div style="margin-top:12px;font-size:1.5rem;">🥇🥈🥉⭐🎖️</div>
+    </div>
+    <div class="dash-card">
+      <h4>⚡ Level Saat Ini</h4>
+      <div class="dash-value" style="color:#FD79A8;">Specialist</div>
+      <div class="dash-bar"><div class="dash-bar-fill" data-width="60%" style="width:0;background:var(--gradient-3);"></div></div>
+    </div>
+    <div class="dash-card">
+      <h4>📚 Modul Selesai</h4>
+      <div class="dash-value" style="color:#00B894;">18<span style="font-size:1rem;color:var(--text-muted);"> / 25</span></div>
+      <div class="dash-bar"><div class="dash-bar-fill" data-width="72%" style="width:0;background:linear-gradient(90deg,#00B894,#55EFC4);"></div></div>
+    </div>
+    <div class="dash-card">
+      <h4>🤖 Simulasi Selesai</h4>
+      <div class="dash-value" style="color:#E17055;">7</div>
+      <div class="dash-bar"><div class="dash-bar-fill" data-width="47%" style="width:0;background:linear-gradient(90deg,#E17055,#FDCB6E);"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section" id="mulai">
+  <div class="animate-on-scroll">
+    <div style="font-size:3rem;margin-bottom:20px;">🚀</div>
+    <h2>Siap Menemukan <span style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Jalur Juaramu?</span></h2>
+    <p>Mulai tes bakat sekarang dan biarkan VocaPath membimbing langkah kariermu menuju masa depan gemilang.</p>
+    <button class="btn btn-primary" onclick="document.getElementById('start-test-btn').click()" style="font-size:1.1rem;padding:16px 40px;">🎯 Mulai Tes Bakat Gratis</button>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">🧭 <span>VocaPath</span></div>
+      <p>Navigator Karir SMK — Mapping Your Potential, Engineering Your Future. Platform pemetaan karier untuk siswa SMK Indonesia.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Fitur</h4>
+      <a href="#discovery">Discovery Center</a>
+      <a href="#fitur">Ruang Belajar</a>
+      <a href="#fitur">Voca-Lab</a>
+      <a href="#fitur">Competition Hub</a>
+    </div>
+    <div class="footer-col">
+      <h4>Jurusan</h4>
+      <a href="#jurusan">Teknik Pengelasan</a>
+      <a href="#jurusan">Mekatronika</a>
+      <a href="#jurusan">TKJ</a>
+      <a href="#jurusan">DPIB / TKR</a>
+    </div>
+    <div class="footer-col">
+      <h4>Bantuan</h4>
+      <a href="#guide">Petunjuk Akses</a>
+      <a href="#gamifikasi">Gamifikasi</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#">Kontak</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 VocaPath — Navigator Karir SMK. All rights reserved.
+  </div>
+</footer>
+
+<!-- ===== CHATBOT ===== -->
+<button class="chatbot-toggle" id="chatbot-toggle" aria-label="Open chatbot">🤖</button>
+<div class="chatbot-window" id="chatbot-window">
+  <div class="chatbot-header">
+    <div class="bot-avatar">🤖</div>
+    <div class="bot-info">
+      <h4>Voca-Bot</h4>
+      <span>🟢 Online — siap membantu!</span>
+    </div>
+  </div>
+  <div class="chatbot-messages" id="chatbot-messages"></div>
+  <div class="chatbot-input">
+    <input type="text" id="chat-input" placeholder="Ketik pertanyaanmu..." autocomplete="off">
+    <button id="chat-send" aria-label="Send message">➤</button>
+  </div>
+</div>
+
+<!-- ===== TEST MODAL ===== -->
+<div class="modal-overlay" id="test-modal">
+  <div class="modal">
+    <button class="modal-close" id="test-modal-close">✕</button>
+    <div style="text-align:center;margin-bottom:24px;">
+      <div style="font-size:2rem;margin-bottom:8px;">🔬</div>
+      <h2 style="font-size:1.5rem;">Discovery Center — Tes RIASEC</h2>
+      <p style="color:var(--text-muted);font-size:0.9rem;">Temukan kepribadian dan jurusan terbaikmu</p>
+    </div>
+    <div id="test-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
